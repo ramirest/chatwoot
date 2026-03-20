@@ -1,0 +1,75 @@
+<%
+require 'uri'
+
+database_connection_uri = ENV['DATABASE_CONNECTION_URI']
+database_url = ENV['DATABASE_URL']
+raw_database_uri = if !database_connection_uri.to_s.empty?
+                     database_connection_uri
+                   elsif !database_url.to_s.empty?
+                     database_url
+                   end
+
+parsed_database_uri = raw_database_uri ? URI.parse(raw_database_uri) : nil
+
+postgres_host = ENV['POSTGRES_HOST']
+postgres_port = ENV['POSTGRES_PORT']
+postgres_database = ENV['POSTGRES_DATABASE']
+postgres_username = ENV['POSTGRES_USERNAME']
+postgres_password = ENV['POSTGRES_PASSWORD']
+
+postgres_host = nil if postgres_host.to_s.empty?
+postgres_port = nil if postgres_port.to_s.empty?
+postgres_database = nil if postgres_database.to_s.empty?
+postgres_username = nil if postgres_username.to_s.empty?
+postgres_password = nil if postgres_password.to_s.empty?
+
+database_name_from_uri = parsed_database_uri&.path&.sub(%r{^/}, '')
+database_name_from_uri = nil if database_name_from_uri.to_s.empty?
+
+resolved_postgres_host = postgres_host || parsed_database_uri&.host || 'localhost'
+resolved_postgres_port = postgres_port || parsed_database_uri&.port || '5432'
+resolved_postgres_database = postgres_database || database_name_from_uri
+resolved_postgres_username = postgres_username || parsed_database_uri&.user
+resolved_postgres_password = postgres_password || parsed_database_uri&.password
+postgres_prepared_statements = ENV['POSTGRES_PREPARED_STATEMENTS']
+postgres_prepared_statements = if !postgres_prepared_statements.to_s.empty?
+                                 postgres_prepared_statements
+                               elsif !raw_database_uri.to_s.empty?
+                                 'false'
+                               else
+                                 'true'
+                               end
+%>
+
+default: &default
+  adapter: postgresql
+  encoding: unicode
+  host: <%= resolved_postgres_host %>
+  port: <%= resolved_postgres_port %>
+  prepared_statements: <%= postgres_prepared_statements %>
+   # ref: https://github.com/mperham/sidekiq/issues/2985#issuecomment-531097962
+  pool: <%= Sidekiq.server? ? ENV.fetch('SIDEKIQ_CONCURRENCY', 10) : ENV.fetch('RAILS_MAX_THREADS', 5) %>
+  # frequency in seconds to periodically run the Reaper, which attempts
+  # to find and recover connections from dead threads
+  reaping_frequency: <%= ENV.fetch('DB_POOL_REAPING_FREQUENCY', 30) %>
+  variables:
+    # we are setting this value to be close to the racktimeout value. we will iterate and reduce this value going forward
+    statement_timeout: <%= ENV["POSTGRES_STATEMENT_TIMEOUT"] || "14s" %>
+
+development:
+  <<: *default
+  database: "<%= resolved_postgres_database || 'chatwoot_dev' %>"
+  username: "<%= resolved_postgres_username || 'postgres' %>"
+  password: "<%= resolved_postgres_password || '' %>"
+
+test:
+  <<: *default
+  database: "<%= resolved_postgres_database || 'chatwoot_test' %>"
+  username: "<%= resolved_postgres_username || 'postgres' %>"
+  password: "<%= resolved_postgres_password || '' %>"
+
+production:
+  <<: *default
+  database: "<%= resolved_postgres_database || 'chatwoot_production' %>"
+  username: "<%= resolved_postgres_username || 'chatwoot_prod' %>"
+  password: "<%= resolved_postgres_password || 'chatwoot_prod' %>"

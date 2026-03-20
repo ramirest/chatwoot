@@ -1,0 +1,51 @@
+services:
+  - type: web
+    name: chatwoot-web
+    runtime: ruby
+    rootDir: chatwoot
+    buildCommand: bundle install && bundle exec rails assets:precompile && bundle exec rails db:prepare
+    startCommand: bundle exec rails s -p $PORT -b 0.0.0.0
+    healthCheckPath: /
+    autoDeploy: false
+    envVars:
+      - key: RAILS_ENV
+        value: production
+      - key: FRONTEND_URL
+        value: https://SEU_FRONTEND_URL
+      - key: POSTGRES_DATABASE
+        value: SEU_POSTGRES_DATABASE
+      - key: POSTGRES_HOST
+        value: SEU_POSTGRES_HOST
+      - key: POSTGRES_PASSWORD
+        value: SEU_POSTGRES_PASSWORD
+      - key: POSTGRES_USERNAME
+        value: SEU_POSTGRES_USERNAME
+      - key: REDIS_URL
+        value: SEU_REDIS_URL
+      - key: SECRET_KEY_BASE
+        value: SUA_SECRET_KEY_BASE
+
+  - type: worker
+    name: chatwoot-worker
+    runtime: ruby
+    rootDir: chatwoot
+    buildCommand: bundle install && bundle exec rails db:prepare
+    startCommand: bundle exec sidekiq -C config/sidekiq.yml
+    autoDeploy: false
+    envVars:
+      - key: RAILS_ENV
+        value: production
+      - key: FRONTEND_URL
+        value: https://SEU_FRONTEND_URL
+      - key: POSTGRES_DATABASE
+        value: SEU_POSTGRES_DATABASE
+      - key: POSTGRES_HOST
+        value: SEU_POSTGRES_HOST
+      - key: POSTGRES_PASSWORD
+        value: SEU_POSTGRES_PASSWORD
+      - key: POSTGRES_USERNAME
+        value: SEU_POSTGRES_USERNAME
+      - key: REDIS_URL
+        value: SEU_REDIS_URL
+      - key: SECRET_KEY_BASE
+        value: SUA_SECRET_KEY_BASE

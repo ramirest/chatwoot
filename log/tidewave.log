@@ -1,0 +1,351 @@
+# Logfile created on 2026-03-20 15:44:46 +0000 by logger.rb/v1.7.0
+D, [2026-03-20T15:44:46.552397 #1] DEBUG -- : Registered tool: write_project_file
+D, [2026-03-20T15:44:46.559446 #1] DEBUG -- : Registered tool: shell_eval
+D, [2026-03-20T15:44:46.563734 #1] DEBUG -- : Registered tool: read_project_file
+D, [2026-03-20T15:44:46.564600 #1] DEBUG -- : Registered tool: project_eval
+D, [2026-03-20T15:44:46.566806 #1] DEBUG -- : Registered tool: list_project_files
+D, [2026-03-20T15:44:46.569348 #1] DEBUG -- : Registered tool: get_source_location
+D, [2026-03-20T15:44:46.571806 #1] DEBUG -- : Registered tool: get_package_location
+D, [2026-03-20T15:44:46.572762 #1] DEBUG -- : Registered tool: get_models
+D, [2026-03-20T15:44:46.573639 #1] DEBUG -- : Registered tool: get_logs
+D, [2026-03-20T15:44:46.574252 #1] DEBUG -- : Registered tool: get_docs
+D, [2026-03-20T15:44:46.575893 #1] DEBUG -- : Registered tool: execute_sql_query
+D, [2026-03-20T15:44:46.576510 #1] DEBUG -- : Registered tool: edit_project_file
+I, [2026-03-20T15:44:46.578112 #1]  INFO -- : Starting MCP server as Rack middleware: tidewave v0.2.0
+I, [2026-03-20T15:44:46.579015 #1]  INFO -- : Available tools: write_project_file, shell_eval, read_project_file, project_eval, list_project_files, get_source_location, get_package_location, get_models, get_logs, get_docs, execute_sql_query, edit_project_file
+I, [2026-03-20T15:44:46.580113 #1]  INFO -- : Available resources: 
+D, [2026-03-20T15:44:46.582139 #1] DEBUG -- : Starting Rack transport with path prefix: /tidewave
+D, [2026-03-20T15:44:46.583372 #1] DEBUG -- : DNS rebinding protection enabled. Allowed origins: 
+D, [2026-03-20T19:11:21.881408 #1] DEBUG -- : Registered tool: write_project_file
+D, [2026-03-20T19:11:21.882398 #1] DEBUG -- : Registered tool: shell_eval
+D, [2026-03-20T19:11:21.882682 #1] DEBUG -- : Registered tool: read_project_file
+D, [2026-03-20T19:11:21.883403 #1] DEBUG -- : Registered tool: project_eval
+D, [2026-03-20T19:11:21.883901 #1] DEBUG -- : Registered tool: list_project_files
+D, [2026-03-20T19:11:21.884289 #1] DEBUG -- : Registered tool: get_source_location
+D, [2026-03-20T19:11:21.885150 #1] DEBUG -- : Registered tool: get_package_location
+D, [2026-03-20T19:11:21.885970 #1] DEBUG -- : Registered tool: get_models
+D, [2026-03-20T19:11:21.886714 #1] DEBUG -- : Registered tool: get_logs
+D, [2026-03-20T19:11:21.888422 #1] DEBUG -- : Registered tool: get_docs
+D, [2026-03-20T19:11:21.889291 #1] DEBUG -- : Registered tool: execute_sql_query
+D, [2026-03-20T19:11:21.889742 #1] DEBUG -- : Registered tool: edit_project_file
+I, [2026-03-20T19:11:21.890465 #1]  INFO -- : Starting MCP server as Rack middleware: tidewave v0.2.0
+I, [2026-03-20T19:11:21.891146 #1]  INFO -- : Available tools: write_project_file, shell_eval, read_project_file, project_eval, list_project_files, get_source_location, get_package_location, get_models, get_logs, get_docs, execute_sql_query, edit_project_file
+I, [2026-03-20T19:11:21.892058 #1]  INFO -- : Available resources: 
+D, [2026-03-20T19:11:21.893051 #1] DEBUG -- : Starting Rack transport with path prefix: /tidewave
+D, [2026-03-20T19:11:21.894134 #1] DEBUG -- : DNS rebinding protection enabled. Allowed origins: 
+D, [2026-03-20T19:11:21.947334 #1] DEBUG -- : Registered tool: write_project_file
+D, [2026-03-20T19:11:21.949020 #1] DEBUG -- : Registered tool: shell_eval
+D, [2026-03-20T19:11:21.949909 #1] DEBUG -- : Registered tool: read_project_file
+D, [2026-03-20T19:11:21.952408 #1] DEBUG -- : Registered tool: project_eval
+D, [2026-03-20T19:11:21.953642 #1] DEBUG -- : Registered tool: list_project_files
+D, [2026-03-20T19:11:21.954561 #1] DEBUG -- : Registered tool: get_source_location
+D, [2026-03-20T19:11:21.956077 #1] DEBUG -- : Registered tool: get_package_location
+D, [2026-03-20T19:11:21.956586 #1] DEBUG -- : Registered tool: get_models
+D, [2026-03-20T19:11:21.959010 #1] DEBUG -- : Registered tool: get_logs
+D, [2026-03-20T19:11:21.960220 #1] DEBUG -- : Registered tool: get_docs
+D, [2026-03-20T19:11:21.960529 #1] DEBUG -- : Registered tool: execute_sql_query
+D, [2026-03-20T19:11:21.963152 #1] DEBUG -- : Registered tool: edit_project_file
+I, [2026-03-20T19:11:21.977756 #1]  INFO -- : Starting MCP server as Rack middleware: tidewave v0.2.0
+I, [2026-03-20T19:11:21.981866 #1]  INFO -- : Available tools: write_project_file, shell_eval, read_project_file, project_eval, list_project_files, get_source_location, get_package_location, get_models, get_logs, get_docs, execute_sql_query, edit_project_file
+I, [2026-03-20T19:11:21.993538 #1]  INFO -- : Available resources: 
+D, [2026-03-20T19:11:21.995765 #1] DEBUG -- : Starting Rack transport with path prefix: /tidewave
+D, [2026-03-20T19:11:21.996942 #1] DEBUG -- : DNS rebinding protection enabled. Allowed origins: 
+D, [2026-03-20T19:13:12.234518 #1] DEBUG -- : Rack request path: /
+D, [2026-03-20T19:13:22.943283 #1] DEBUG -- : Rack request path: /flutter_service_worker.js
+D, [2026-03-20T19:13:53.717595 #1] DEBUG -- : Rack request path: /favicon.ico
+D, [2026-03-20T19:24:57.612090 #1] DEBUG -- : Registered tool: write_project_file
+D, [2026-03-20T19:24:57.612743 #1] DEBUG -- : Registered tool: shell_eval
+D, [2026-03-20T19:24:57.615649 #1] DEBUG -- : Registered tool: read_project_file
+D, [2026-03-20T19:24:57.616161 #1] DEBUG -- : Registered tool: project_eval
+D, [2026-03-20T19:24:57.616461 #1] DEBUG -- : Registered tool: list_project_files
+D, [2026-03-20T19:24:57.616887 #1] DEBUG -- : Registered tool: get_source_location
+D, [2026-03-20T19:24:57.619140 #1] DEBUG -- : Registered tool: get_package_location
+D, [2026-03-20T19:24:57.620070 #1] DEBUG -- : Registered tool: get_models
+D, [2026-03-20T19:24:57.622005 #1] DEBUG -- : Registered tool: get_logs
+D, [2026-03-20T19:24:57.625937 #1] DEBUG -- : Registered tool: get_docs
+D, [2026-03-20T19:24:57.626860 #1] DEBUG -- : Registered tool: execute_sql_query
+D, [2026-03-20T19:24:57.629083 #1] DEBUG -- : Registered tool: edit_project_file
+I, [2026-03-20T19:24:57.630087 #1]  INFO -- : Starting MCP server as Rack middleware: tidewave v0.2.0
+I, [2026-03-20T19:24:57.630774 #1]  INFO -- : Available tools: write_project_file, shell_eval, read_project_file, project_eval, list_project_files, get_source_location, get_package_location, get_models, get_logs, get_docs, execute_sql_query, edit_project_file
+I, [2026-03-20T19:24:57.632376 #1]  INFO -- : Available resources: 
+D, [2026-03-20T19:24:57.632817 #1] DEBUG -- : Starting Rack transport with path prefix: /tidewave
+D, [2026-03-20T19:24:57.633424 #1] DEBUG -- : DNS rebinding protection enabled. Allowed origins: 
+D, [2026-03-20T19:24:57.650672 #1] DEBUG -- : Registered tool: write_project_file
+D, [2026-03-20T19:24:57.652014 #1] DEBUG -- : Registered tool: shell_eval
+D, [2026-03-20T19:24:57.654138 #1] DEBUG -- : Registered tool: read_project_file
+D, [2026-03-20T19:24:57.655078 #1] DEBUG -- : Registered tool: project_eval
+D, [2026-03-20T19:24:57.655485 #1] DEBUG -- : Registered tool: list_project_files
+D, [2026-03-20T19:24:57.656680 #1] DEBUG -- : Registered tool: get_source_location
+D, [2026-03-20T19:24:57.657223 #1] DEBUG -- : Registered tool: get_package_location
+D, [2026-03-20T19:24:57.657691 #1] DEBUG -- : Registered tool: get_models
+D, [2026-03-20T19:24:57.657953 #1] DEBUG -- : Registered tool: get_logs
+D, [2026-03-20T19:24:57.658691 #1] DEBUG -- : Registered tool: get_docs
+D, [2026-03-20T19:24:57.660383 #1] DEBUG -- : Registered tool: execute_sql_query
+D, [2026-03-20T19:24:57.661569 #1] DEBUG -- : Registered tool: edit_project_file
+I, [2026-03-20T19:24:57.662172 #1]  INFO -- : Starting MCP server as Rack middleware: tidewave v0.2.0
+I, [2026-03-20T19:24:57.662429 #1]  INFO -- : Available tools: write_project_file, shell_eval, read_project_file, project_eval, list_project_files, get_source_location, get_package_location, get_models, get_logs, get_docs, execute_sql_query, edit_project_file
+I, [2026-03-20T19:24:57.662821 #1]  INFO -- : Available resources: 
+D, [2026-03-20T19:24:57.663226 #1] DEBUG -- : Starting Rack transport with path prefix: /tidewave
+D, [2026-03-20T19:24:57.664371 #1] DEBUG -- : DNS rebinding protection enabled. Allowed origins: 
+D, [2026-03-20T19:32:42.860021 #1] DEBUG -- : Registered tool: write_project_file
+D, [2026-03-20T19:32:42.860833 #1] DEBUG -- : Registered tool: shell_eval
+D, [2026-03-20T19:32:42.861035 #1] DEBUG -- : Registered tool: read_project_file
+D, [2026-03-20T19:32:42.861221 #1] DEBUG -- : Registered tool: project_eval
+D, [2026-03-20T19:32:42.861437 #1] DEBUG -- : Registered tool: list_project_files
+D, [2026-03-20T19:32:42.861659 #1] DEBUG -- : Registered tool: get_source_location
+D, [2026-03-20T19:32:42.861856 #1] DEBUG -- : Registered tool: get_package_location
+D, [2026-03-20T19:32:42.862050 #1] DEBUG -- : Registered tool: get_models
+D, [2026-03-20T19:32:42.862255 #1] DEBUG -- : Registered tool: get_logs
+D, [2026-03-20T19:32:42.862453 #1] DEBUG -- : Registered tool: get_docs
+D, [2026-03-20T19:32:42.862633 #1] DEBUG -- : Registered tool: execute_sql_query
+D, [2026-03-20T19:32:42.862890 #1] DEBUG -- : Registered tool: edit_project_file
+I, [2026-03-20T19:32:42.863109 #1]  INFO -- : Starting MCP server as Rack middleware: tidewave v0.2.0
+I, [2026-03-20T19:32:42.863268 #1]  INFO -- : Available tools: write_project_file, shell_eval, read_project_file, project_eval, list_project_files, get_source_location, get_package_location, get_models, get_logs, get_docs, execute_sql_query, edit_project_file
+I, [2026-03-20T19:32:42.863425 #1]  INFO -- : Available resources: 
+D, [2026-03-20T19:32:42.863647 #1] DEBUG -- : Starting Rack transport with path prefix: /tidewave
+D, [2026-03-20T19:32:42.863861 #1] DEBUG -- : DNS rebinding protection enabled. Allowed origins: 
+D, [2026-03-20T19:32:54.758106 #1] DEBUG -- : Registered tool: write_project_file
+D, [2026-03-20T19:32:54.759630 #1] DEBUG -- : Registered tool: shell_eval
+D, [2026-03-20T19:32:54.760615 #1] DEBUG -- : Registered tool: read_project_file
+D, [2026-03-20T19:32:54.761591 #1] DEBUG -- : Registered tool: project_eval
+D, [2026-03-20T19:32:54.761961 #1] DEBUG -- : Registered tool: list_project_files
+D, [2026-03-20T19:32:54.762271 #1] DEBUG -- : Registered tool: get_source_location
+D, [2026-03-20T19:32:54.764250 #1] DEBUG -- : Registered tool: get_package_location
+D, [2026-03-20T19:32:54.764903 #1] DEBUG -- : Registered tool: get_models
+D, [2026-03-20T19:32:54.765740 #1] DEBUG -- : Registered tool: get_logs
+D, [2026-03-20T19:32:54.766472 #1] DEBUG -- : Registered tool: get_docs
+D, [2026-03-20T19:32:54.766774 #1] DEBUG -- : Registered tool: execute_sql_query
+D, [2026-03-20T19:32:54.767026 #1] DEBUG -- : Registered tool: edit_project_file
+I, [2026-03-20T19:32:54.767297 #1]  INFO -- : Starting MCP server as Rack middleware: tidewave v0.2.0
+I, [2026-03-20T19:32:54.767710 #1]  INFO -- : Available tools: write_project_file, shell_eval, read_project_file, project_eval, list_project_files, get_source_location, get_package_location, get_models, get_logs, get_docs, execute_sql_query, edit_project_file
+I, [2026-03-20T19:32:54.770065 #1]  INFO -- : Available resources: 
+D, [2026-03-20T19:32:54.771550 #1] DEBUG -- : Starting Rack transport with path prefix: /tidewave
+D, [2026-03-20T19:32:54.771925 #1] DEBUG -- : DNS rebinding protection enabled. Allowed origins: 
+D, [2026-03-20T19:34:41.518600 #1] DEBUG -- : Rack request path: /
+D, [2026-03-20T19:34:45.515522 #1] DEBUG -- : Rack request path: /favicon.ico
+D, [2026-03-20T19:48:01.078023 #1] DEBUG -- : Registered tool: write_project_file
+D, [2026-03-20T19:48:01.080445 #1] DEBUG -- : Registered tool: shell_eval
+D, [2026-03-20T19:48:01.081029 #1] DEBUG -- : Registered tool: read_project_file
+D, [2026-03-20T19:48:01.081542 #1] DEBUG -- : Registered tool: project_eval
+D, [2026-03-20T19:48:01.081878 #1] DEBUG -- : Registered tool: list_project_files
+D, [2026-03-20T19:48:01.082362 #1] DEBUG -- : Registered tool: get_source_location
+D, [2026-03-20T19:48:01.082989 #1] DEBUG -- : Registered tool: get_package_location
+D, [2026-03-20T19:48:01.083657 #1] DEBUG -- : Registered tool: get_models
+D, [2026-03-20T19:48:01.084114 #1] DEBUG -- : Registered tool: get_logs
+D, [2026-03-20T19:48:01.084439 #1] DEBUG -- : Registered tool: get_docs
+D, [2026-03-20T19:48:01.084813 #1] DEBUG -- : Registered tool: execute_sql_query
+D, [2026-03-20T19:48:01.085335 #1] DEBUG -- : Registered tool: edit_project_file
+I, [2026-03-20T19:48:01.085928 #1]  INFO -- : Starting MCP server as Rack middleware: tidewave v0.2.0
+I, [2026-03-20T19:48:01.086472 #1]  INFO -- : Available tools: write_project_file, shell_eval, read_project_file, project_eval, list_project_files, get_source_location, get_package_location, get_models, get_logs, get_docs, execute_sql_query, edit_project_file
+I, [2026-03-20T19:48:01.086862 #1]  INFO -- : Available resources: 
+D, [2026-03-20T19:48:01.087164 #1] DEBUG -- : Starting Rack transport with path prefix: /tidewave
+D, [2026-03-20T19:48:01.087483 #1] DEBUG -- : DNS rebinding protection enabled. Allowed origins: 
+D, [2026-03-20T19:48:01.130003 #1] DEBUG -- : Registered tool: write_project_file
+D, [2026-03-20T19:48:01.132058 #1] DEBUG -- : Registered tool: shell_eval
+D, [2026-03-20T19:48:01.132604 #1] DEBUG -- : Registered tool: read_project_file
+D, [2026-03-20T19:48:01.133002 #1] DEBUG -- : Registered tool: project_eval
+D, [2026-03-20T19:48:01.133414 #1] DEBUG -- : Registered tool: list_project_files
+D, [2026-03-20T19:48:01.133776 #1] DEBUG -- : Registered tool: get_source_location
+D, [2026-03-20T19:48:01.134245 #1] DEBUG -- : Registered tool: get_package_location
+D, [2026-03-20T19:48:01.134721 #1] DEBUG -- : Registered tool: get_models
+D, [2026-03-20T19:48:01.135450 #1] DEBUG -- : Registered tool: get_logs
+D, [2026-03-20T19:48:01.135642 #1] DEBUG -- : Registered tool: get_docs
+D, [2026-03-20T19:48:01.135984 #1] DEBUG -- : Registered tool: execute_sql_query
+D, [2026-03-20T19:48:01.137047 #1] DEBUG -- : Registered tool: edit_project_file
+I, [2026-03-20T19:48:01.137432 #1]  INFO -- : Starting MCP server as Rack middleware: tidewave v0.2.0
+I, [2026-03-20T19:48:01.138747 #1]  INFO -- : Available tools: write_project_file, shell_eval, read_project_file, project_eval, list_project_files, get_source_location, get_package_location, get_models, get_logs, get_docs, execute_sql_query, edit_project_file
+I, [2026-03-20T19:48:01.139089 #1]  INFO -- : Available resources: 
+D, [2026-03-20T19:48:01.139699 #1] DEBUG -- : Starting Rack transport with path prefix: /tidewave
+D, [2026-03-20T19:48:01.140657 #1] DEBUG -- : DNS rebinding protection enabled. Allowed origins: 
+D, [2026-03-20T19:48:02.000638 #1] DEBUG -- : Registered tool: write_project_file
+D, [2026-03-20T19:48:02.001505 #1] DEBUG -- : Registered tool: shell_eval
+D, [2026-03-20T19:48:02.001768 #1] DEBUG -- : Registered tool: read_project_file
+D, [2026-03-20T19:48:02.002273 #1] DEBUG -- : Registered tool: project_eval
+D, [2026-03-20T19:48:02.002493 #1] DEBUG -- : Registered tool: list_project_files
+D, [2026-03-20T19:48:02.002741 #1] DEBUG -- : Registered tool: get_source_location
+D, [2026-03-20T19:48:02.002927 #1] DEBUG -- : Registered tool: get_package_location
+D, [2026-03-20T19:48:02.003255 #1] DEBUG -- : Registered tool: get_models
+D, [2026-03-20T19:48:02.003500 #1] DEBUG -- : Registered tool: get_logs
+D, [2026-03-20T19:48:02.003815 #1] DEBUG -- : Registered tool: get_docs
+D, [2026-03-20T19:48:02.004057 #1] DEBUG -- : Registered tool: execute_sql_query
+D, [2026-03-20T19:48:02.004301 #1] DEBUG -- : Registered tool: edit_project_file
+I, [2026-03-20T19:48:02.004514 #1]  INFO -- : Starting MCP server as Rack middleware: tidewave v0.2.0
+I, [2026-03-20T19:48:02.004658 #1]  INFO -- : Available tools: write_project_file, shell_eval, read_project_file, project_eval, list_project_files, get_source_location, get_package_location, get_models, get_logs, get_docs, execute_sql_query, edit_project_file
+I, [2026-03-20T19:48:02.004943 #1]  INFO -- : Available resources: 
+D, [2026-03-20T19:48:02.005257 #1] DEBUG -- : Starting Rack transport with path prefix: /tidewave
+D, [2026-03-20T19:48:02.005821 #1] DEBUG -- : DNS rebinding protection enabled. Allowed origins: 
+D, [2026-03-20T19:48:51.135942 #1] DEBUG -- : Rack request path: /
+D, [2026-03-20T19:49:05.996237 #1] DEBUG -- : Rack request path: /favicon.ico
+D, [2026-03-20T20:01:21.397327 #1] DEBUG -- : Registered tool: write_project_file
+D, [2026-03-20T20:01:21.400089 #1] DEBUG -- : Registered tool: shell_eval
+D, [2026-03-20T20:01:21.401165 #1] DEBUG -- : Registered tool: read_project_file
+D, [2026-03-20T20:01:21.401688 #1] DEBUG -- : Registered tool: project_eval
+D, [2026-03-20T20:01:21.402191 #1] DEBUG -- : Registered tool: list_project_files
+D, [2026-03-20T20:01:21.402566 #1] DEBUG -- : Registered tool: get_source_location
+D, [2026-03-20T20:01:21.402992 #1] DEBUG -- : Registered tool: get_package_location
+D, [2026-03-20T20:01:21.403319 #1] DEBUG -- : Registered tool: get_models
+D, [2026-03-20T20:01:21.405681 #1] DEBUG -- : Registered tool: get_logs
+D, [2026-03-20T20:01:21.406769 #1] DEBUG -- : Registered tool: get_docs
+D, [2026-03-20T20:01:21.408612 #1] DEBUG -- : Registered tool: execute_sql_query
+D, [2026-03-20T20:01:21.409067 #1] DEBUG -- : Registered tool: edit_project_file
+I, [2026-03-20T20:01:21.409416 #1]  INFO -- : Starting MCP server as Rack middleware: tidewave v0.2.0
+I, [2026-03-20T20:01:21.409799 #1]  INFO -- : Available tools: write_project_file, shell_eval, read_project_file, project_eval, list_project_files, get_source_location, get_package_location, get_models, get_logs, get_docs, execute_sql_query, edit_project_file
+I, [2026-03-20T20:01:21.410269 #1]  INFO -- : Available resources: 
+D, [2026-03-20T20:01:21.410834 #1] DEBUG -- : Starting Rack transport with path prefix: /tidewave
+D, [2026-03-20T20:01:21.411511 #1] DEBUG -- : DNS rebinding protection enabled. Allowed origins: 
+D, [2026-03-20T20:01:21.423698 #1] DEBUG -- : Registered tool: write_project_file
+D, [2026-03-20T20:01:21.424976 #1] DEBUG -- : Registered tool: shell_eval
+D, [2026-03-20T20:01:21.425402 #1] DEBUG -- : Registered tool: read_project_file
+D, [2026-03-20T20:01:21.429870 #1] DEBUG -- : Registered tool: project_eval
+D, [2026-03-20T20:01:21.433398 #1] DEBUG -- : Registered tool: list_project_files
+D, [2026-03-20T20:01:21.434039 #1] DEBUG -- : Registered tool: get_source_location
+D, [2026-03-20T20:01:21.434312 #1] DEBUG -- : Registered tool: write_project_file
+D, [2026-03-20T20:01:21.434442 #1] DEBUG -- : Registered tool: get_package_location
+D, [2026-03-20T20:01:21.434701 #1] DEBUG -- : Registered tool: shell_eval
+D, [2026-03-20T20:01:21.435275 #1] DEBUG -- : Registered tool: read_project_file
+D, [2026-03-20T20:01:21.435547 #1] DEBUG -- : Registered tool: get_models
+D, [2026-03-20T20:01:21.435582 #1] DEBUG -- : Registered tool: project_eval
+D, [2026-03-20T20:01:21.436289 #1] DEBUG -- : Registered tool: list_project_files
+D, [2026-03-20T20:01:21.436692 #1] DEBUG -- : Registered tool: get_source_location
+D, [2026-03-20T20:01:21.437021 #1] DEBUG -- : Registered tool: get_package_location
+D, [2026-03-20T20:01:21.437315 #1] DEBUG -- : Registered tool: get_models
+D, [2026-03-20T20:01:21.435847 #1] DEBUG -- : Registered tool: get_logs
+D, [2026-03-20T20:01:21.437560 #1] DEBUG -- : Registered tool: get_logs
+D, [2026-03-20T20:01:21.438435 #1] DEBUG -- : Registered tool: get_docs
+D, [2026-03-20T20:01:21.438675 #1] DEBUG -- : Registered tool: execute_sql_query
+D, [2026-03-20T20:01:21.439028 #1] DEBUG -- : Registered tool: edit_project_file
+I, [2026-03-20T20:01:21.439305 #1]  INFO -- : Starting MCP server as Rack middleware: tidewave v0.2.0
+I, [2026-03-20T20:01:21.439584 #1]  INFO -- : Available tools: write_project_file, shell_eval, read_project_file, project_eval, list_project_files, get_source_location, get_package_location, get_models, get_logs, get_docs, execute_sql_query, edit_project_file
+I, [2026-03-20T20:01:21.439910 #1]  INFO -- : Available resources: 
+D, [2026-03-20T20:01:21.440312 #1] DEBUG -- : Starting Rack transport with path prefix: /tidewave
+D, [2026-03-20T20:01:21.440590 #1] DEBUG -- : DNS rebinding protection enabled. Allowed origins: 
+D, [2026-03-20T20:01:21.438265 #1] DEBUG -- : Registered tool: get_docs
+D, [2026-03-20T20:01:21.441917 #1] DEBUG -- : Registered tool: execute_sql_query
+D, [2026-03-20T20:01:21.442348 #1] DEBUG -- : Registered tool: edit_project_file
+I, [2026-03-20T20:01:21.442738 #1]  INFO -- : Starting MCP server as Rack middleware: tidewave v0.2.0
+I, [2026-03-20T20:01:21.444230 #1]  INFO -- : Available tools: write_project_file, shell_eval, read_project_file, project_eval, list_project_files, get_source_location, get_package_location, get_models, get_logs, get_docs, execute_sql_query, edit_project_file
+I, [2026-03-20T20:01:21.444770 #1]  INFO -- : Available resources: 
+D, [2026-03-20T20:01:21.448329 #1] DEBUG -- : Starting Rack transport with path prefix: /tidewave
+D, [2026-03-20T20:01:21.448612 #1] DEBUG -- : DNS rebinding protection enabled. Allowed origins: 
+D, [2026-03-20T20:01:58.561168 #1] DEBUG -- : Rack request path: /
+D, [2026-03-20T20:02:07.936164 #1] DEBUG -- : Rack request path: /favicon.ico
+D, [2026-03-20T20:20:07.158121 #1] DEBUG -- : Registered tool: write_project_file
+D, [2026-03-20T20:20:07.159366 #1] DEBUG -- : Registered tool: shell_eval
+D, [2026-03-20T20:20:07.160618 #1] DEBUG -- : Registered tool: read_project_file
+D, [2026-03-20T20:20:07.163121 #1] DEBUG -- : Registered tool: project_eval
+D, [2026-03-20T20:20:07.164276 #1] DEBUG -- : Registered tool: list_project_files
+D, [2026-03-20T20:20:07.165334 #1] DEBUG -- : Registered tool: get_source_location
+D, [2026-03-20T20:20:07.166907 #1] DEBUG -- : Registered tool: get_package_location
+D, [2026-03-20T20:20:07.167989 #1] DEBUG -- : Registered tool: get_models
+D, [2026-03-20T20:20:07.168666 #1] DEBUG -- : Registered tool: get_logs
+D, [2026-03-20T20:20:07.171736 #1] DEBUG -- : Registered tool: get_docs
+D, [2026-03-20T20:20:07.173869 #1] DEBUG -- : Registered tool: execute_sql_query
+D, [2026-03-20T20:20:07.175667 #1] DEBUG -- : Registered tool: edit_project_file
+I, [2026-03-20T20:20:07.177935 #1]  INFO -- : Starting MCP server as Rack middleware: tidewave v0.2.0
+I, [2026-03-20T20:20:07.191568 #1]  INFO -- : Available tools: write_project_file, shell_eval, read_project_file, project_eval, list_project_files, get_source_location, get_package_location, get_models, get_logs, get_docs, execute_sql_query, edit_project_file
+I, [2026-03-20T20:20:07.194526 #1]  INFO -- : Available resources: 
+D, [2026-03-20T20:20:07.196462 #1] DEBUG -- : Starting Rack transport with path prefix: /tidewave
+D, [2026-03-20T20:20:07.197139 #1] DEBUG -- : DNS rebinding protection enabled. Allowed origins: 
+D, [2026-03-20T20:20:07.489923 #1] DEBUG -- : Registered tool: write_project_file
+D, [2026-03-20T20:20:07.491253 #1] DEBUG -- : Registered tool: shell_eval
+D, [2026-03-20T20:20:07.491908 #1] DEBUG -- : Registered tool: read_project_file
+D, [2026-03-20T20:20:07.493368 #1] DEBUG -- : Registered tool: project_eval
+D, [2026-03-20T20:20:07.493877 #1] DEBUG -- : Registered tool: list_project_files
+D, [2026-03-20T20:20:07.494283 #1] DEBUG -- : Registered tool: get_source_location
+D, [2026-03-20T20:20:07.498410 #1] DEBUG -- : Registered tool: get_package_location
+D, [2026-03-20T20:20:07.499211 #1] DEBUG -- : Registered tool: get_models
+D, [2026-03-20T20:20:07.500432 #1] DEBUG -- : Registered tool: get_logs
+D, [2026-03-20T20:20:07.503148 #1] DEBUG -- : Registered tool: get_docs
+D, [2026-03-20T20:20:07.503710 #1] DEBUG -- : Registered tool: execute_sql_query
+D, [2026-03-20T20:20:07.505185 #1] DEBUG -- : Registered tool: edit_project_file
+I, [2026-03-20T20:20:07.506367 #1]  INFO -- : Starting MCP server as Rack middleware: tidewave v0.2.0
+I, [2026-03-20T20:20:07.507779 #1]  INFO -- : Available tools: write_project_file, shell_eval, read_project_file, project_eval, list_project_files, get_source_location, get_package_location, get_models, get_logs, get_docs, execute_sql_query, edit_project_file
+I, [2026-03-20T20:20:07.509445 #1]  INFO -- : Available resources: 
+D, [2026-03-20T20:20:07.511065 #1] DEBUG -- : Starting Rack transport with path prefix: /tidewave
+D, [2026-03-20T20:20:07.511691 #1] DEBUG -- : DNS rebinding protection enabled. Allowed origins: 
+D, [2026-03-20T20:20:07.937512 #1] DEBUG -- : Registered tool: write_project_file
+D, [2026-03-20T20:20:07.944399 #1] DEBUG -- : Registered tool: shell_eval
+D, [2026-03-20T20:20:07.951619 #1] DEBUG -- : Registered tool: read_project_file
+D, [2026-03-20T20:20:07.953017 #1] DEBUG -- : Registered tool: project_eval
+D, [2026-03-20T20:20:07.955540 #1] DEBUG -- : Registered tool: list_project_files
+D, [2026-03-20T20:20:07.967106 #1] DEBUG -- : Registered tool: get_source_location
+D, [2026-03-20T20:20:07.979486 #1] DEBUG -- : Registered tool: get_package_location
+D, [2026-03-20T20:20:07.980971 #1] DEBUG -- : Registered tool: get_models
+D, [2026-03-20T20:20:07.981607 #1] DEBUG -- : Registered tool: get_logs
+D, [2026-03-20T20:20:07.981908 #1] DEBUG -- : Registered tool: get_docs
+D, [2026-03-20T20:20:07.983589 #1] DEBUG -- : Registered tool: execute_sql_query
+D, [2026-03-20T20:20:07.984284 #1] DEBUG -- : Registered tool: edit_project_file
+I, [2026-03-20T20:20:07.990036 #1]  INFO -- : Starting MCP server as Rack middleware: tidewave v0.2.0
+I, [2026-03-20T20:20:07.992355 #1]  INFO -- : Available tools: write_project_file, shell_eval, read_project_file, project_eval, list_project_files, get_source_location, get_package_location, get_models, get_logs, get_docs, execute_sql_query, edit_project_file
+I, [2026-03-20T20:20:07.993926 #1]  INFO -- : Available resources: 
+D, [2026-03-20T20:20:07.995363 #1] DEBUG -- : Starting Rack transport with path prefix: /tidewave
+D, [2026-03-20T20:20:07.995893 #1] DEBUG -- : DNS rebinding protection enabled. Allowed origins: 
+D, [2026-03-20T20:38:17.426079 #1] DEBUG -- : Registered tool: write_project_file
+D, [2026-03-20T20:38:17.433296 #1] DEBUG -- : Registered tool: shell_eval
+D, [2026-03-20T20:38:17.434624 #1] DEBUG -- : Registered tool: read_project_file
+D, [2026-03-20T20:38:17.435330 #1] DEBUG -- : Registered tool: project_eval
+D, [2026-03-20T20:38:17.439055 #1] DEBUG -- : Registered tool: list_project_files
+D, [2026-03-20T20:38:17.450417 #1] DEBUG -- : Registered tool: get_source_location
+D, [2026-03-20T20:38:17.451393 #1] DEBUG -- : Registered tool: get_package_location
+D, [2026-03-20T20:38:17.455583 #1] DEBUG -- : Registered tool: get_models
+D, [2026-03-20T20:38:17.455946 #1] DEBUG -- : Registered tool: get_logs
+D, [2026-03-20T20:38:17.459313 #1] DEBUG -- : Registered tool: get_docs
+D, [2026-03-20T20:38:17.461200 #1] DEBUG -- : Registered tool: execute_sql_query
+D, [2026-03-20T20:38:17.463624 #1] DEBUG -- : Registered tool: edit_project_file
+I, [2026-03-20T20:38:17.464739 #1]  INFO -- : Starting MCP server as Rack middleware: tidewave v0.2.0
+I, [2026-03-20T20:38:17.468897 #1]  INFO -- : Available tools: write_project_file, shell_eval, read_project_file, project_eval, list_project_files, get_source_location, get_package_location, get_models, get_logs, get_docs, execute_sql_query, edit_project_file
+I, [2026-03-20T20:38:17.469314 #1]  INFO -- : Available resources: 
+D, [2026-03-20T20:38:17.469644 #1] DEBUG -- : Starting Rack transport with path prefix: /tidewave
+D, [2026-03-20T20:38:17.470119 #1] DEBUG -- : DNS rebinding protection enabled. Allowed origins: 
+D, [2026-03-20T20:38:17.670741 #1] DEBUG -- : Registered tool: write_project_file
+D, [2026-03-20T20:38:17.671672 #1] DEBUG -- : Registered tool: shell_eval
+D, [2026-03-20T20:38:17.672451 #1] DEBUG -- : Registered tool: read_project_file
+D, [2026-03-20T20:38:17.673378 #1] DEBUG -- : Registered tool: project_eval
+D, [2026-03-20T20:38:17.674762 #1] DEBUG -- : Registered tool: list_project_files
+D, [2026-03-20T20:38:17.675219 #1] DEBUG -- : Registered tool: get_source_location
+D, [2026-03-20T20:38:17.678165 #1] DEBUG -- : Registered tool: get_package_location
+D, [2026-03-20T20:38:17.679622 #1] DEBUG -- : Registered tool: get_models
+D, [2026-03-20T20:38:17.680093 #1] DEBUG -- : Registered tool: get_logs
+D, [2026-03-20T20:38:17.681237 #1] DEBUG -- : Registered tool: get_docs
+D, [2026-03-20T20:38:17.681627 #1] DEBUG -- : Registered tool: execute_sql_query
+D, [2026-03-20T20:38:17.682143 #1] DEBUG -- : Registered tool: edit_project_file
+I, [2026-03-20T20:38:17.683494 #1]  INFO -- : Starting MCP server as Rack middleware: tidewave v0.2.0
+I, [2026-03-20T20:38:17.683889 #1]  INFO -- : Available tools: write_project_file, shell_eval, read_project_file, project_eval, list_project_files, get_source_location, get_package_location, get_models, get_logs, get_docs, execute_sql_query, edit_project_file
+I, [2026-03-20T20:38:17.685445 #1]  INFO -- : Available resources: 
+D, [2026-03-20T20:38:17.687024 #1] DEBUG -- : Starting Rack transport with path prefix: /tidewave
+D, [2026-03-20T20:38:17.687451 #1] DEBUG -- : DNS rebinding protection enabled. Allowed origins: 
+D, [2026-03-20T20:38:18.263049 #1] DEBUG -- : Registered tool: write_project_file
+D, [2026-03-20T20:38:18.263812 #1] DEBUG -- : Registered tool: shell_eval
+D, [2026-03-20T20:38:18.264171 #1] DEBUG -- : Registered tool: read_project_file
+D, [2026-03-20T20:38:18.264417 #1] DEBUG -- : Registered tool: project_eval
+D, [2026-03-20T20:38:18.264712 #1] DEBUG -- : Registered tool: list_project_files
+D, [2026-03-20T20:38:18.265615 #1] DEBUG -- : Registered tool: get_source_location
+D, [2026-03-20T20:38:18.266020 #1] DEBUG -- : Registered tool: get_package_location
+D, [2026-03-20T20:38:18.266437 #1] DEBUG -- : Registered tool: get_models
+D, [2026-03-20T20:38:18.267438 #1] DEBUG -- : Registered tool: get_logs
+D, [2026-03-20T20:38:18.268005 #1] DEBUG -- : Registered tool: get_docs
+D, [2026-03-20T20:38:18.268381 #1] DEBUG -- : Registered tool: execute_sql_query
+D, [2026-03-20T20:38:18.268596 #1] DEBUG -- : Registered tool: edit_project_file
+I, [2026-03-20T20:38:18.268850 #1]  INFO -- : Starting MCP server as Rack middleware: tidewave v0.2.0
+I, [2026-03-20T20:38:18.269278 #1]  INFO -- : Available tools: write_project_file, shell_eval, read_project_file, project_eval, list_project_files, get_source_location, get_package_location, get_models, get_logs, get_docs, execute_sql_query, edit_project_file
+I, [2026-03-20T20:38:18.272209 #1]  INFO -- : Available resources: 
+D, [2026-03-20T20:38:18.272659 #1] DEBUG -- : Starting Rack transport with path prefix: /tidewave
+D, [2026-03-20T20:38:18.272987 #1] DEBUG -- : DNS rebinding protection enabled. Allowed origins: 
+D, [2026-03-20T20:52:07.214725 #1] DEBUG -- : Registered tool: write_project_file
+D, [2026-03-20T20:52:07.215685 #1] DEBUG -- : Registered tool: shell_eval
+D, [2026-03-20T20:52:07.215916 #1] DEBUG -- : Registered tool: read_project_file
+D, [2026-03-20T20:52:07.216182 #1] DEBUG -- : Registered tool: project_eval
+D, [2026-03-20T20:52:07.216438 #1] DEBUG -- : Registered tool: list_project_files
+D, [2026-03-20T20:52:07.216661 #1] DEBUG -- : Registered tool: get_source_location
+D, [2026-03-20T20:52:07.216891 #1] DEBUG -- : Registered tool: get_package_location
+D, [2026-03-20T20:52:07.217105 #1] DEBUG -- : Registered tool: get_models
+D, [2026-03-20T20:52:07.217331 #1] DEBUG -- : Registered tool: get_logs
+D, [2026-03-20T20:52:07.217533 #1] DEBUG -- : Registered tool: get_docs
+D, [2026-03-20T20:52:07.217738 #1] DEBUG -- : Registered tool: execute_sql_query
+D, [2026-03-20T20:52:07.217982 #1] DEBUG -- : Registered tool: edit_project_file
+I, [2026-03-20T20:52:07.218251 #1]  INFO -- : Starting MCP server as Rack middleware: tidewave v0.2.0
+I, [2026-03-20T20:52:07.218463 #1]  INFO -- : Available tools: write_project_file, shell_eval, read_project_file, project_eval, list_project_files, get_source_location, get_package_location, get_models, get_logs, get_docs, execute_sql_query, edit_project_file
+I, [2026-03-20T20:52:07.219047 #1]  INFO -- : Available resources: 
+D, [2026-03-20T20:52:07.219346 #1] DEBUG -- : Starting Rack transport with path prefix: /tidewave
+D, [2026-03-20T20:52:07.219555 #1] DEBUG -- : DNS rebinding protection enabled. Allowed origins: 
+D, [2026-03-20T21:00:59.479783 #1] DEBUG -- : Rack request path: /
