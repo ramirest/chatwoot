@@ -2,48 +2,58 @@ services:
   - type: web
     name: chatwoot-web
     runtime: ruby
-    buildCommand: bundle install && bundle exec rails assets:precompile && bundle exec rails db:prepare
+    buildCommand: bundle install && NODE_OPTIONS=--max-old-space-size=4096 bundle exec rails assets:precompile
     startCommand: bundle exec rails s -p $PORT -b 0.0.0.0
     healthCheckPath: /
     autoDeploy: false
     envVars:
       - key: RAILS_ENV
         value: production
+      - key: NODE_OPTIONS
+        value: --max-old-space-size=4096
       - key: FRONTEND_URL
-        value: https://SEU_FRONTEND_URL
+        sync: false
+      - key: DATABASE_URL
+        sync: false
       - key: POSTGRES_DATABASE
-        value: SEU_POSTGRES_DATABASE
+        sync: false
       - key: POSTGRES_HOST
-        value: SEU_POSTGRES_HOST
+        sync: false
+      - key: POSTGRES_PORT
+        sync: false
       - key: POSTGRES_PASSWORD
-        value: SEU_POSTGRES_PASSWORD
+        sync: false
       - key: POSTGRES_USERNAME
-        value: SEU_POSTGRES_USERNAME
+        sync: false
       - key: REDIS_URL
-        value: SEU_REDIS_URL
+        sync: false
       - key: SECRET_KEY_BASE
-        value: SUA_SECRET_KEY_BASE
+        sync: false
 
   - type: worker
     name: chatwoot-worker
     runtime: ruby
-    buildCommand: bundle install && bundle exec rails db:prepare
+    buildCommand: bundle install
     startCommand: bundle exec sidekiq -C config/sidekiq.yml
     autoDeploy: false
     envVars:
       - key: RAILS_ENV
         value: production
       - key: FRONTEND_URL
-        value: https://SEU_FRONTEND_URL
+        sync: false
+      - key: DATABASE_URL
+        sync: false
       - key: POSTGRES_DATABASE
-        value: SEU_POSTGRES_DATABASE
+        sync: false
       - key: POSTGRES_HOST
-        value: SEU_POSTGRES_HOST
+        sync: false
+      - key: POSTGRES_PORT
+        sync: false
       - key: POSTGRES_PASSWORD
-        value: SEU_POSTGRES_PASSWORD
+        sync: false
       - key: POSTGRES_USERNAME
-        value: SEU_POSTGRES_USERNAME
+        sync: false
       - key: REDIS_URL
-        value: SEU_REDIS_URL
+        sync: false
       - key: SECRET_KEY_BASE
-        value: SUA_SECRET_KEY_BASE
+        sync: false
