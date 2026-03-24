@@ -4,7 +4,7 @@ services:
     runtime: ruby
     buildCommand: bundle install && NODE_OPTIONS=--max-old-space-size=4096 bundle exec rails assets:precompile
     startCommand: bundle exec rails s -p $PORT -b 0.0.0.0
-    healthCheckPath: /
+    healthCheckPath: /health
     autoDeploy: false
     envVars:
       - key: RAILS_ENV
